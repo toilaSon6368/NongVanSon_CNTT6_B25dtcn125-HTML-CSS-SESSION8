@@ -1,0 +1,59 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+body {
+  font-family: "Poppins", sans-serif;
+  background-color: white;
+  color: black;
+}
+.header {
+  color: white;
+  background-color: #0ea5e9;
+  text-align: center;
+}
+.menu {
+  background-color: #0284c7;
+  text-align: center;
+  padding: 9px;
+}
+.menu a {
+  margin: 0 15px;
+  text-decoration: none;
+  color: blue;
+  font-weight: 700;
+  transition: 0.5s;
+  margin: 20px;
+}
+.menu a:hover {
+  color: blue;
+  background-color: #0284c7;
+  padding: 8px 6px;
+  border-radius: 8px;
+}
+
+.text {
+  color: black;
+  padding: 20px;
+  font-size: 18px;
+  margin: 10px;
+}
+.introduce {
+  background-color: #bae6fd;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 12px;
+}
+.footer {
+  background-color: black;
+  text-align: center;
+  padding: 10px;
+  color: white;
+}
+.reputation {
+  background-color: #e0f2fe;
+  padding: 20px;
+  margin: 20px;
+  border-radius: 12px;
+}
